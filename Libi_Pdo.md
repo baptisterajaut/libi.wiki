@@ -1,7 +1,7 @@
 #Libi_pdo
 
 ##pdoco($libi_pdo)
-Very simple : gives back a pdo object
+Very simple : gives back a pdo object  
 Give always $libi_pdo to parameters, it comes from libi_config
 
 ##$libi_pdo
