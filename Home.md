@@ -1,3 +1,4 @@
 Welcome to the libi wiki!
-libi is a small library/micro framework that gives some useful functions for php
+libi is a small library/micro framework that gives some useful functions for php.
+
 Definitely not MVC.
