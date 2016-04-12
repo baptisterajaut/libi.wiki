@@ -24,4 +24,7 @@ secure_var and filter_var($var, FILTER_SANITIZE_NUMBER_INT);
 that's it
 
 ##posta($name)
-posta is a very powerful tool for forms, you can use it everywhere, for value or in php to get the session variable you want
+Enhanced post function but with session variables!  
+sends something which in in post and send it in session  
+if post is empty, send which is in session  
+if session is empty, returns null  
