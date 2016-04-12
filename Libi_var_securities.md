@@ -12,7 +12,7 @@ For example
 `if(isset($foo))`  
 `echo 'post foo contains'.$foo;`  
 `else`   
-`echo 'post foo is empty`
+`echo 'post foo is empty';`  
 
 post uses secure_var, and posts doesn't.
 
