@@ -11,8 +11,8 @@ this function is LIFE,very simple but how helpful
 generate a two-collumns row input of your choice  
 $type is the inout type  
 $name is the input name  
-$echo is what you want in front of the input (i.e. : enter your password)
-$argps is to add html info in more.
+$echo is what you want in front of the input (i.e. : enter your password)  
+$args is to add html info in more.
 
 ##show($var)
 simply show something into a debu way.
