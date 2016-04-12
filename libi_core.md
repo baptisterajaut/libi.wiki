@@ -1,5 +1,6 @@
 #libi_core
-The core contains three functions, and two gonna be moved into another module when it should be.
+The core contains three functions, and two gonna be moved into another module when it should be.  
+If you have a strange behavior of libi, run the core (with $libi_welcome set on true) and check if there's no error.
 
 ##resetter(&$name)
 removes the empty spaces in an array and gives back its new lenght (Will be sent in a module)
