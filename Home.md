@@ -10,4 +10,4 @@ Definitely not MVC.
 [Name tools module](Libi_name_tools) - Helpful names function.  
 
 ##Advanced use
-[Override libi_config]([Overriding libi_config) - Let you use a custom configuration on an unique page  
+[Override libi_config](Overriding libi_config) - Let you use a custom configuration on an unique page  
