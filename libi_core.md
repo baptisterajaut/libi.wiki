@@ -5,8 +5,7 @@ If you have a strange behavior of libi, run the core (with $libi_welcome set on 
 ##resetter(&$name)
 removes the empty spaces in an array and gives back its new lenght (Will be sent in a module)
 
-##autoinput($type, $name, $echo, $args)
-**TODO : pass $type into third argument, because it's optionnal**  
+##autoinput($name, $echo [,$type, $args])
 this function is LIFE,very simple but how helpful  
 generate a two-collumns row input of your choice  
 $type is the inout type  
