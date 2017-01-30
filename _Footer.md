@@ -1,1 +1,1 @@
-Libi project wiki - 2016
+Libi project wiki - 2016-2017 - Baptiste Rajaut
