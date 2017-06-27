@@ -8,7 +8,7 @@ Definitely not MVC.
 [Pdo module](Libi_pdo) - Very simple for now, planning to ad automatic table fetching  
 [Var securities module](Libi_var_securities) - Powerful variables geters and securers.  
 [Name tools module](Libi_name_tools) - Helpful names function.  
-[FormBuilder](Libi_Formbuilder) - Quick forms
+[FormBuilder](Libi_Formbuilder) - Quick forms 
 [User functions](Libi_user_func) - For your own functions
 
 ## [Libi_css](libi_css) 
