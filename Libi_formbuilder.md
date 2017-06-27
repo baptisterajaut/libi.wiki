@@ -35,5 +35,5 @@ and as its shown : the first column will be the select id, and the second is wha
 ## addHiddenInput($name[,$value='1',$args=''])
 Similar to addinput, the major difference is that there is no $echo (nothing to show) and you only need one parameter if you have to use this only to distinguish forms.
 
-## render()render()
+## render()
 Returns the complete form ! You have to echo it by yourself.
