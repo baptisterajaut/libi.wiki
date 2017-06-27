@@ -26,9 +26,9 @@ $echo is the label on the left of the button
 $submit is what is written on the button itself
 
 ## addSelectItemFromPdo($name,$echo,$query)
-Quite special, this adds a select input from database 
-$name is the input name
-$echo is what you want in front of the input (i.e. : chose your category) 
+Quite special, this adds a select input from database  
+$name is the input name  
+$echo is what you want in front of the input (i.e. : chose your category)   
 The $query should be a $PdoItem from code like that : `$query=$pdo->query('SELECT ID, VALUE FROM TABLE);`  
 and as its shown : the first column will be the select id, and the second is what's gonna be shown.
 
