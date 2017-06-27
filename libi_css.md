@@ -5,7 +5,7 @@ Inserted in the 0.1.5, the libi css framework has some nice things.
 You should import the libi_css.scss file into your own scss file.
 
 ## If you don't use scss
-inside your <head> tag, use `insertLibiCss()` (see [Core](libi_core) to see the parameters)
+inside your `<head> `tag, use `insertLibiCss()` (see [Core](libi_core) to see the parameters)
 
 # Possibilities
 ## Minor / simple classes
