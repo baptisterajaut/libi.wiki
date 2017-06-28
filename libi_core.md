@@ -8,8 +8,8 @@ removes the empty spaces in an array and gives back its new lenght (Will be sent
 ## autoinput($name, $echo [,$type, $args])
 this function is LIFE,very simple but how helpful  
 generate a two-collumns row input of your choice  
-:warning: Deprecated and will be move into a new "legacy" module in 0.1.6. Please use the [FormBuilder](Libi_Formbuilder) for that 
-$type is the inout type  
+:warning: Deprecated and will be move into a new "legacy" module in 0.1.6. Please use the [FormBuilder](Libi_Formbuilder) for that  
+$type is the input type  
 $name is the input name  
 $echo is what you want in front of the input (i.e. : enter your password)  
 $args is to add html info in more.
