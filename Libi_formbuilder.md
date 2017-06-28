@@ -10,12 +10,12 @@ $page is the `action` equivalent : enter here the page to redirect the current f
 $type is `method` equivalent.
 
 ## addInput($name, $echo [,$type, $args])
-Replaces the legacy auto_input 
-generate a two-collumns row input of your choice (not hidden or submit, see below) 
-$name is the input name
-$echo is what you want in front of the input (i.e. : enter your password) 
-$type is the input type 
-$args is to add free html.
+Replaces the legacy auto_input  
+generate a two-collumns row input of your choice (not hidden or submit, see below)  
+$name is the input name  
+$echo is what you want in front of the input (i.e. : enter your password)  
+$type is the input type  
+$args is to add free html. 
 
 ## addTextArea($name,$echo[,$args='',$value=''])
 Very similar to addInput, but insert a textArea.
