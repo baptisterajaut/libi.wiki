@@ -18,7 +18,7 @@ All new ! Simple css framework
 [Override libi_config](Overriding-libi_config) - Let you use a custom configuration on an unique page  
 
 
-#Why?
+# Why?
 
 because in my scolarship i had numerous courses of php and i'm tired of doing the same things again and again. libi can get you up to 35% less code on simple projects.
 
