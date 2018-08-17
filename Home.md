@@ -1,5 +1,5 @@
 Welcome to the libi wiki!
-libi is a small library/micro framework that gives some useful functions for php.
+libi is a small library that gives some useful functions for php.
 
 Definitely not MVC.
 
@@ -16,3 +16,10 @@ All new ! Simple css framework
 
 ## Advanced use
 [Override libi_config](Overriding-libi_config) - Let you use a custom configuration on an unique page  
+
+
+#Why?
+
+because in my scolarship i had numerous courses of php and i'm tired of doing the same things again and again. libi can get you up to 35% less code on simple projects.
+
+It's not object and procedural for the lightness.
